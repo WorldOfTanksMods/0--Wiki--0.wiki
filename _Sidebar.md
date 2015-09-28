@@ -1,1 +1,2 @@
-custom sidebar
+* [[Home]]
+* [[battleloading.swf]]
