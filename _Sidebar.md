@@ -1,3 +1,6 @@
 * [[Home]]
-* [[AS2-examples]]
+* [[Python]]
+* [[AS2]]
     * [[battleloading.swf]]
+* [[AS3]]
+* [[Skinning]]
