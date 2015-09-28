@@ -71,7 +71,7 @@ After understanding a bit how flash file is structured, we note the
 * `RightItemRenderUI`
 
 both extending `net.wg.gui.lobby.battleloading.PlayerItemRenderer` that has the `textField` field appointed to show the player name.  
-Investigating the find the function `update()` called on `draw()` as follow:
+Investigating we find a function `update()` called on `draw()` as follow:
 
 ```actionscript
 override protected function draw() : void
@@ -81,7 +81,7 @@ override protected function draw() : void
 }
 ```
 
-The problem is that inside `update()` function, the `textField` is formatted from this code
+The problem is that inside `update()` function  the `textField` is formatted from this code
 
 ```actionscript
 App.utils.commons.formatPlayerName(textField,App.utils.commons.getUserProps(this._model.playerName,this._model.clanAbbrev,this._model.region,this._model.igrType));
@@ -144,3 +144,13 @@ override protected function draw() : void
     }
 }
 ```
+
+So, 
+
+1. click on these files
+2. click on edit
+3. add the code
+4. press save button
+5. press save icon
+6. move the battleloading.swf to res_mods/gui/flash
+7. restart wot.
