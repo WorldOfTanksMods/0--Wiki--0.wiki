@@ -51,6 +51,8 @@ Otherwise you can:
 2. iterate over results, check what functions do
 3. repeat global search for named variables or named functions
 
+In Ecplise to make a global search select the project wotsources then use the search feature
+
 ##### 2. Create the mod file
 ...
 
