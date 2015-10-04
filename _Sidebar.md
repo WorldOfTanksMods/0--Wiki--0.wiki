@@ -2,7 +2,7 @@
 * [[Python]]
     * [[usefull software|usefull-software]]
     * [[creating the environment|creating-the-environment]]
-    * [[examples]]
+    * [[modding|modding]]
 * [[AS2]]
     * [[usefull software (AS2)|Usefull-software-(AS2)]]
     * [[battleloading.swf]]
