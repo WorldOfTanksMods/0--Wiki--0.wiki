@@ -1,1 +1,1 @@
-That's all for now! see you later :+1: 
+That's all for now! see you in next page :+1: 
