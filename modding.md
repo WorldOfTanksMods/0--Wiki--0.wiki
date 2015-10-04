@@ -44,7 +44,15 @@ There are mainly 3 ways to modding python files:
 
 
 ##### 1. Locate the code
+There is not a correct tutorial for this, if you understand the WOT structure it's easier to find what you need just with file names.  
+Otherwise you can:
+
+1. use global search on wotsources for some text, for example if you want find code that manage the sixthsense icon then search for "sixthsense" :)
+2. iterate over results, check what functions do
+3. repeat global search for named variables or named functions
 
 ##### 2. Create the mod file
+...
 
 ##### 3. Compile it
+...
