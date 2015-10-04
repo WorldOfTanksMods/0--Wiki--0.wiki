@@ -44,6 +44,8 @@ There are mainly 3 ways to modding python files:
 
 
 ##### 1. Locate the code
+You need to find a function that you can override with your code.  
+At least you should know when and from where the function is called.  
 There is not a correct tutorial for this, if you understand the WOT structure it's easier to find what you need just with file names.  
 Otherwise you can:
 
