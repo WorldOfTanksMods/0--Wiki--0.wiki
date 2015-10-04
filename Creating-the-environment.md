@@ -1,4 +1,3 @@
-#### Creating the environment
 This tutorial explain how set up a great environment to make and share mods in fastest way.  
 The best practice is to have:
 
