@@ -1,3 +1,5 @@
+#### Some basic informations
+
 World Of Tanks python scripts are inside 
 * `res`
 * `res_bw` 
@@ -36,4 +38,13 @@ There are mainly 3 ways to modding python files:
 
 1. Locate the code
 2. Create the mod file
-3. Compile it and move it to `res_mods/scripts/client/mods`
+3. Compile it
+
+***
+
+
+#### 1. Locate the code
+
+#### 2. Create the mod file
+
+#### 3. Compile it
