@@ -1,5 +1,6 @@
 * [[Home]]
 * [[Python]]
+    * [[creating the environment|Python#creating-the-environment]]
 * [[AS2]]
     * [[battleloading.swf]]
 * [[AS3]]
