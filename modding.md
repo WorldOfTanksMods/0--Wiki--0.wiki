@@ -43,8 +43,8 @@ There are mainly 3 ways to modding python files:
 ***
 
 
-#### 1. Locate the code
+##### 1. Locate the code
 
-#### 2. Create the mod file
+##### 2. Create the mod file
 
-#### 3. Compile it
+##### 3. Compile it
