@@ -6,7 +6,7 @@ suggested:
 * [wotmodme] (http://rghost.net/69xh4Znv8)
 
 optional:
-
+* [Git client](https://git-scm.com/download/win)
 * [python 2.7](https://www.python.org/download/releases/2.7/)
 * [PjOrion](http://www.koreanrandom.com/forum/topic/15280-pjorion-%D1%80%D0%B5%D0%B4%D0%B0%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BC%D0%BF%D0%B8%D0%BB%D1%8F%D1%86%D0%B8%D1%8F-%D0%B4%D0%B5%D0%BA%D0%BE%D0%BC%D0%BF%D0%B8%D0%BB%D1%8F%D1%86%D0%B8%D1%8F-%D0%BE%D0%B1%D1%84/)
 
@@ -67,7 +67,7 @@ and
 * click on  `wotmods2/4_clean_all.bat ` to delete content of `wotmods2/files/` 
 
 ##### 3) github repository  
-After created your account on [GitHub](https://github.com/) open the github cmd and go inside  
+After created your account on [GitHub](https://github.com/) and installed [Git client](https://git-scm.com/download/win) ,open the github cmd and go inside  
 `C:/Users/Yournick/wotmods`  
 Then follow these steps: 
 [https://help.github.com/articles/adding-an-existing-project-to-github-using-the-command-line/](https://help.github.com/articles/adding-an-existing-project-to-github-using-the-command-line/)
