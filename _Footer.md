@@ -1,1 +1,1 @@
-a custom footer
+That's all for now! see you later :+1: 
