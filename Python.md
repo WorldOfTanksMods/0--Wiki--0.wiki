@@ -4,7 +4,6 @@ suggested:
 * [Eclipse](https://eclipse.org/) 
 * [PyDev (eclipse plugin)](http://www.pydev.org/manual_101_install.html)
 * [wotmodme] (http://rghost.net/69xh4Znv8)
-* 
 
 optional:
 
@@ -66,3 +65,9 @@ and
 
 * click on  `wotmods2/3_recompile.bat` to compile your mods to `wotmods2/recompiled`
 * click on  `wotmods2/4_clean_all.bat ` to delete content of `wotmods2/files/` 
+
+##### 3) github repository  
+After created your account on [GitHub](https://github.com/) open the github cmd and go inside  
+`C:/Users/Yournick/wotmods`  
+Then follow these steps: 
+[https://help.github.com/articles/adding-an-existing-project-to-github-using-the-command-line/](https://help.github.com/articles/adding-an-existing-project-to-github-using-the-command-line/)
