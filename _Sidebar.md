@@ -4,7 +4,7 @@
     * [[creating the environment|creating-the-environment]]
     * [[examples]]
 * [[AS2]]
-    * [[Usefull software (AS2)|Usefull-software-(AS2)]]
+    * [[usefull software (AS2)|Usefull-software-(AS2)]]
     * [[battleloading.swf]]
 * [[AS3]]
 * [[Skinning]]
