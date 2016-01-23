@@ -8,3 +8,4 @@
     * [[battleloading.swf]]
 * AS3
 * [[Skinning]]
+* [[Resources]]
