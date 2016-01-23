@@ -1,7 +1,7 @@
-Documentation
+# Documentation
 * [BigWorld engine documentation](http://monstrofil.xyz/docs/doc/) (may be somewhat out of date)
 
-Discussion Boards
+# Discussion Boards
 * [Modding forums at koreanrandom.com](http://www.koreanrandom.com/forum/forum/42-%D0%BC%D0%BE%D0%B4%D1%8B-%D0%B4%D0%BB%D1%8F-world-of-tanks/) (RUS/ENG)
 * Community Areas at worldoftanks.eu (posting requires EU game account):
   * [English](http://forum.worldoftanks.eu/index.php?/forum/1470-community-area/)
