@@ -8,8 +8,9 @@ However, `res_bw` contains BigWorld engine's stuff so most likely you will only 
 I'm not even sure you can override things inside `res_bw`.  
 
 At the origin, all game modifications were overriding original files in `res` folder and so corrupting the client.  
-In order to avoid this situation, Wargaming created  `res_mods` folder where all content is dinamically loaded instead the original files.  
-This is obtained adding `res_mods` in `paths.xml` before `res` declaration, so that class loader look inside `res_mods` before `res`.
+In order to avoid this situation, Wargaming created `res_mods` folder where all content is dynamically loaded instead of the original files.  
+
+This is obtained by adding `res_mods` in `paths.xml` before `res` declaration, so that class loader look inside `res_mods` before `res`:
 
 ```xml
 <root>
@@ -24,19 +25,19 @@ This is obtained adding `res_mods` in `paths.xml` before `res` declaration, so t
 </root>
 ```
 
-However there was another trouble: since each modification consist in a Wot modified file, was not possible use multiple mods.  
-As example, let's suppose a player want install a mod X that replace Avatar.py.  
-After a while he also want install a mod Y that also replace the same Avatar.py..  
-As result the player only has working the last mod installed.  
+However there was another trouble: since each modification was made by overriding original python script files with files of same name, it was not possible to use multiple mods which would have altered same files.  
 
-Then was introduced the mod loader:  
-it's composed by 
-1. `res_mods/scripts/client/mods/__init__.pyc` (empty file)
-2. `res_mods/scripts/client/cameraNode.pyc` (the loader)
+As an example, let's suppose a player want install a mod X that overrides original Avatar.py from `res` with a new one in `res_mods`.  
+After a while he also wants to install a mod Y that also replaces the same Avatar.py in `res_mods`.  
+As result only the latest mod (Y) is working and the previous mod (X) was overridden and not working anymore.
 
-The loader look inside `res_mods/scripts/client/mods`  for any `.pyc` file and load it at runtime instead the "startup replacing method".  
-This is a great way, since every mod can override a lot of original functions and with a chain system so that other mods still work.  
+Then a mod loader was introduced by modders. It's composed of:
 
+1. `res_mods/<version>/scripts/client/mods/__init__.pyc` (empty file)
+2. `res_mods/<version>/scripts/client/CameraNode.pyc` (the loader)
+
+The loader looks inside `res_mods/<version>/scripts/client/mods` for any `.pyc` file and loads those at runtime instead of  using old way of replacing the "startup replacing method".
+This is a great way, since every mod can override a lot of original functions and with a chain system like this in place,  other mods keeps on working.  
 
 There are mainly 3 steps to modding python files:
 
@@ -50,14 +51,15 @@ There are mainly 3 steps to modding python files:
 ##### 1. Locate the code
 You need to find a function that you can override with your code.  
 At least you should know when and from where the function is called.  
-There is not a correct tutorial for this, if you understand the WOT structure it's easier to find what you need just with file names.  
+There is no correct tutorial for this, but if you understand the game's file structure it's easier to find what you need just with file names.  
+
 Otherwise you can:
 
-1. use global search on wotsources for some text, for example if you want find code that manage the sixthsense icon then search for "sixthsense" :)
-2. iterate over results, check what functions do
-3. repeat global search for named variables or named functions
+1. Use global search on wotsources for some text, for example if you want find code that manage the sixthsense icon then search for "sixthsense" :)
+2. Iterate over results, check what functions do
+3. Repeat global search for named variables or named functions
 
-In Ecplise to make a global search select the project wotsources then use the search feature
+In Eclipse, to make a global search, select the project wotsources then use the search feature.
 
 ##### 2. Create the mod file
 Let's suppose there is an original file called `tank.py`:
@@ -65,26 +67,26 @@ Let's suppose there is an original file called `tank.py`:
 ```python
 # tank.py
 class TankGun:
-    def shot(self):
+    def shoot(self):
         # ... some code here!
 ```
-Now you would like create a mod to change it behavior,  doesn't matter the file name you choose.  
-For example, you would like write in the python.log when you shot.  
+Now if you would like to create a mod to change its behavior,  doesn't matter the file name you choose.  
+For example, in case you would like to write a message to python.log when you shoot, you could do following:  
 
 ```python
 # myawesomemod.py
-def new_shot(self):
-    print "i'm going to shot!"
-    return old_shot(self)
+def new_shoot(self):
+    print "i'm going to shoot!"
+    return old_shoot(self)
 
-old_shot = TankGun.shot
-TankGun.shot = new_shot
+old_shoot = TankGun.shoot
+TankGun.shoot = new_shoot
 ```
 The code is pretty simple:
 
-1. define a new function `new_shot` with same signature as original, and log "i'm going to shot!"
-2. save the original function code in `old_shot`
-3. inject the new function code
+1. define a new function `new_shoot` with same signature as original, and log "i'm going to shoot!".
+2. save the original function code in `old_shoot`.
+3. inject the new function code.
 
 ##### 3. Compile it
-Compile the mod back in .pyc and move it to `res_mods/scripts/client/mods/`, don't forget the mod loader!
+Compile the mod back in to .pyc and move it to `res_mods/<version>/scripts/client/mods/`, don't forget the mod loader!
