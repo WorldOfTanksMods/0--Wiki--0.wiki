@@ -1,4 +1,4 @@
-#### Usefull software
+#### Useful software
 suggested:
 
 * [Eclipse](https://eclipse.org/) 
