@@ -1,6 +1,6 @@
 * [[Home]]
 * Python
-    * [[Useful software|usefull-software]]
+    * [[Useful software|useful-software]]
     * [[Creating the environment|creating-the-environment]]
     * [[Modding|modding]]
 * AS2
