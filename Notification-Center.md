@@ -23,7 +23,7 @@ Messages can have different icons associated with them. For a complete list, loo
 [View Image](http://s22.postimg.org/k5g0doe9t/Notification_Types.png)<br>
 The command for sending a message is:
 ```python
-SystemMessages.pushMessage("This is the message", SystemMessages.SM_TYPE.type_of_message) 
+SystemMessages.pushMessage("This is a message", SystemMessages.SM_TYPE.type_of_message) 
 ```
 Types of messages are the following:<br>
 <i>Error, Warning, Information, GameGreeting, PowerLevel, FinancialTransactionWithGold, FinancialTransactionWithCredits, FortificationStartUp, PurchaseForGold, DismantlingForGold, PurchaseForCredits, Selling, Remove, Repair, CustomizationForGold, CustomizationForCredits</i>
