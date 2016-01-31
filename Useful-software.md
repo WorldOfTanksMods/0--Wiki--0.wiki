@@ -4,6 +4,7 @@ suggested:
 * [Eclipse](https://eclipse.org/) 
 * [PyDev (eclipse plugin)](http://www.pydev.org/manual_101_install.html)
 * [wotmodme] (http://rghost.net/69xh4Znv8)
+* [Decompiled WoT 0.9.13] (http://rghost.net/download/68mLQLfK8/0ce44582e628e87cfad8c921f976a7e3b66240c5/0.9.13_CT_53_Decompile_WOT.zip)
 
 optional:
 * [Git client](https://git-scm.com/download/win)
