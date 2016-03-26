@@ -8,5 +8,6 @@
     * [[Useful software (AS2)|Useful-software-(AS2)]]
     * [[battleloading.swf]]
 * AS3
+* [[Testing and Debugging|Testing-and-Debugging]]
 * [[Skinning]]
 * [[Resources]]
