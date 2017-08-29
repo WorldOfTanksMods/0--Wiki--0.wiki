@@ -1,4 +1,4 @@
-#### Some basic informations
+#### Some basic information
 
 World Of Tanks python scripts are inside 
 * `res`
@@ -25,7 +25,7 @@ This is obtained by adding `res_mods` in `paths.xml` before `res` declaration, s
 </root>
 ```
 
-However there was another trouble: since each modification was made by overriding original python script files with files of same name, it was not possible to use multiple mods which would have altered same files.  
+However there was another problem: since each modification was made by overriding original python script files with files of same name, it was not possible to use multiple mods which would have altered same files.  
 
 As an example, let's suppose a player want install a mod X that overrides original Avatar.py from `res` with a new one in `res_mods`.  
 After a while he also wants to install a mod Y that also replaces the same Avatar.py in `res_mods`.  
