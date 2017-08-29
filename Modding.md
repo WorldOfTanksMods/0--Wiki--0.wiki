@@ -84,7 +84,7 @@ TankGun.shoot = new_shoot
 ```
 The code is pretty simple:
 
-1. define a new function `new_shoot` with same signature as original, and log "i'm going to shoot!".
+1. define a new function `new_shoot` with the same signature as the original, and log "i'm going to shoot!".
 2. save the original function code in `old_shoot`.
 3. inject the new function code.
 
