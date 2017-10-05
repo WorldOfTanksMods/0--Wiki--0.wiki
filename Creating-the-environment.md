@@ -38,18 +38,18 @@ Then click on `2_decompile.bat`, that will decompile all python files and decryp
 You should see something like this  
 ![](http://i.imgur.com/9Qx37sV.png)  
 
-It could be confusing, so some .bat can be removed as follow:  
+It could be confusing, so some .bat can be removed as follows:  
 ![](http://i.imgur.com/RwYDAUh.png)
 
-.bat are working from inside Eclipse too,so:
+.bat works from inside Eclipse too, so:
 
 * click on `wotmods2/wotsources/1_load_wot_files.bat` to load wot files to `wotmods2/wotsources/files/originals`
-* click on `wotmods2/wotsources/2_decompile.bat` to decompile wot files to `wotmods2/wotsources/files/decompiled`
+* click on `wotmods2/wotsources/2_decompile.bat` to decompile wot files to `wotmods2/wotsources/files/decompyled`
 * click on `wotmods2/wotsources/4_clean_all.bat` to delete content of `wotmods2/wotsources/files/`
 
 and
 
-* click on  `wotmods2/3_recompile.bat` to compile your mods to `wotmods2/recompiled`
+* click on  `wotmods2/3_recompile.bat` to compile your mods to `wotmods2/files/recompyled`
 * click on  `wotmods2/4_clean_all.bat ` to delete content of `wotmods2/files/` 
 
 ##### 3) github repository  
