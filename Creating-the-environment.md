@@ -16,13 +16,13 @@ It's assumed that the main directory is your `C:/Users/Yournick`.
 In C:/Users/Yournick,  extract [wotmodme] (http://rghost.net/69xh4Znv8) inside a folder named "wotsources", and repeat for a folder named "wotmods".  
 You should see something like  
 
-1. `C:/Users/Yournick/wotmods/files`
-2. `C:/Users/Yournick/wotsources/files`
+1. `C:/Users/Yournick/wotmods/..`
+2. `C:/Users/Yournick/wotsources/..`
 
 In wotsources, check for `1_load_wot_files.bat` and open it with text editor:  
 Replace `C:\Games\World_of_Tanks` for your Wot path and close.  
-Run it and files likes .py, .xml , .def will be copied in `wotsources/originals/` folder.  
-Then click on `2_decompile.bat`, that will decompile all python files and decrypt xml files in `wotsources/uncompyled`.  
+Run it and files likes .py, .xml , .def will be copied in `wotsources/files/originals/` folder.  
+Then click on `2_decompile.bat`, that will decompile all python files and decrypt xml files in `wotsources/files/uncompyled`.  
 
 
 ##### 2) Creating workspace
@@ -30,10 +30,10 @@ Then click on `2_decompile.bat`, that will decompile all python files and decryp
 1. Install [Eclipse](https://eclipse.org/)  and [PyDev (eclipse plugin)](http://www.pydev.org/manual_101_install.html).  
 2. Press on File->New->Other..-> PyDev project  
 3. insert your favorite project name  
-4. uncheck `Project Contents->Use Defaults` and browse to your `C:/Users/Yournick/wotmods/files`  
+4. uncheck `Project Contents->Use Defaults` and browse to your `C:/Users/Yournick/wotmods`  
 5. as project type select Python and as Grammar Version select 2.7  
 6. select "create links to existing sources"  and press next  
-7. select add sources and browse to 2. `C:/Users/Yournick/wotsources/files`, press finish  
+7. select add sources and browse to 2. `C:/Users/Yournick/wotsources`, press finish  
 
 You should see something like this  
 ![](http://i.imgur.com/9Qx37sV.png)  
