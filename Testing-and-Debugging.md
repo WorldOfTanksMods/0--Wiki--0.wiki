@@ -37,7 +37,6 @@ $WOT_SOURCES="C:\Path\To\WoT\Sources"
 $WOT_RES_MODS="C:\Games\World_of_Tanks\res_mods\0.9.20.0"
 ```
 ```powershell
-cd "${WOT_SOURCES}\scripts\common"
 cat "${WOT_SOURCES}\scripts\common\debug_utils.py" | %{$_ -Replace "_logLevel = LOG_LEVEL.RELEASE", "_logLevel = LOG_LEVEL.DEV"} | Out-File "${env:TEMP}\debug_utils.py" -Encoding utf8
 python -m py_compile "${env:TEMP}\debug_utils.py"
 mkdir "${WOT_RES_MODS}\scripts\common"
