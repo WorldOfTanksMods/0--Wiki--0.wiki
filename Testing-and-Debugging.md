@@ -15,7 +15,7 @@ The intro movie which is shown after loading screen and before login page can be
     </scriptsPreferences>
 
 ## Turning on game's debug logging
-By default WoT logs to `python.log` only `INFO` and higher level log events. To see `DEBUG` level log events, you need to modify `scripts\common\debug_utils` module. Assuming you have already decompiled game's sources, open debug_utils.py in a text editor and find statements:
+By default WoT logs to `python.log` only `INFO` and higher level log events. To see `DEBUG` level log events, you need to modify `scripts\common\debug_utils` module. Assuming you have already decompiled game's sources, open `debug_utils.py` in a text editor and find statements:
 ```python
 if CURRENT_REALM == 'DEV':
     _logLevel = LOG_LEVEL.DEV
