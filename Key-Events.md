@@ -43,4 +43,5 @@ def new_handler(event):
         SystemMessages.pushMessage(key)
     old_handler(event)
     return
+game.handleKeyEvent = new_handler
 ```
