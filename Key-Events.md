@@ -30,7 +30,7 @@ isDown, key, mods, isRepeat = game.convertKeyEvent(event)
 Where `mods` is: `1` if `.isShiftDown()`;
                  `2` if `.isCtrlDown()`;
                  `4` if `.isAltDown()`;
-                 `0` if nothing is pressed but the key
+                 `0` if nothing is pressed but the key.
 You can also get all the key code from `import Keys`
 Example Code:
 ```py
