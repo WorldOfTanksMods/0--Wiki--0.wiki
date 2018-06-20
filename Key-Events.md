@@ -31,7 +31,13 @@ Where `mods` is: `1` if `.isShiftDown()`;
                  `2` if `.isCtrlDown()`;
                  `4` if `.isAltDown()`;
                  `0` if nothing is pressed but the key
+You can also get all the key code from `import Keys`
 Example Code:
+```py
+import Keys
+print(Keys.KEY_V) # Return 47
+```
+Final Example Code:
 ```py
 import BigWorld, game
 from gui import SystemMessages
