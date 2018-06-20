@@ -4,7 +4,7 @@
     * [[Creating the environment|creating-the-environment]]
     * [[Modding|modding]]
     * [[Sending notifications|Notification-center]]
-    * [[Custom listener for key event|Key-Event]]
+    * [[Custom listener for key event|Key-Events]]
 * AS2
     * [[Useful software (AS2)|Useful-software-(AS2)]]
     * [[battleloading.swf]]
