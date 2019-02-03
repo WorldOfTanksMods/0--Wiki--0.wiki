@@ -39,7 +39,7 @@ Scripts are being run on the login screen. We need to wait until the player logs
 
 ```python
 def sendMessage(message, type):
-    if SystemMessages.g_instance is not None:  # If ready to show the message
+    if BigWorld.player():  # If ready to show the message
         SystemMessages.pushMessage(message, type) 
     else: 
         BigWorld.callback(1, functools.partial(sendMessage, message, type)) # Wait 1 second and try again
