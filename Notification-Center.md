@@ -55,7 +55,7 @@ import functools
 from gui import SystemMessages  
 
 def sendMessage(message, type):
-    if SystemMessages.g_instance is not None:  
+    if BigWorld.player():  
         SystemMessages.pushMessage(message, type) 
     else: 
         BigWorld.callback(1, functools.partial(sendMessage, message, type)) 
