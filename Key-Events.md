@@ -32,6 +32,7 @@ Where `mods` is: `1` if `.isShiftDown()`;
                  `4` if `.isAltDown()`;
                  `0` if nothing is pressed but the key.
 You can also get all the key code from `import Keys`. You can find a list of keys from `/scripts/client/Keys.pyc`
+
 Example Code:
 ```py
 import Keys
